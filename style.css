@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./assets/bg.jpg\ \(1\).jpeg);
+    background-position: bottom left;
+    animation: bgMovement 5s linear infinite;
+}
+
+#car {
+    height: 180px;
+    width: 200px;
+    position: absolute;
+    bottom: 0;
+    left: 500px;
+    animation: carmovement 3s ease-in-out 4s forwards;
+}
+
+#car img {
+    height: 100%;
+    width: 100%;
+}
+
+#bike {
+    height: 120px;
+    width: 140px;
+    position: absolute;
+    bottom: 0;
+    left: 300px;
+    animation: bikemovement 3s ease-in 7s forwards;
+    transform: rotate(0deg);
+    transform-origin: bottom left;
+    transition: all 0.5s ease-in-out;
+}
+
+#bike:hover {
+    transform: rotate(-75deg);
+
+}
+
+#bike img {
+    height: 100%;
+    width: 100%;
+}
+
+#superman {
+    height: 150px;
+    width: 190px;
+    position: absolute;
+    top: 300px;
+    left: -300px;
+    animation: supermananimation 7s linear forwards;
+
+}
+
+#superman img {
+    height: 100%;
+    width: 100%;
+}
+
+@keyframes bgMovement {
+    0% {
+        background-position: bottom left;
+    }
+
+    100% {
+        background-position: bottom right;
+    }
+
+}
+
+@keyframes carmovement {
+    0% {
+        left: 500px;
+    }
+
+    100% {
+        left: 1500px;
+    }
+}
+
+@keyframes bikemovement {
+    0% {
+        left: 300px;
+    }
+
+    50% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(-75deg);
+    }
+
+    80% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        left: 2000px;
+    }
+
+
+}
+
+@keyframes supermananimation {
+    0% {
+        left: -300px;
+    }
+
+    100% {
+        left: 2000px;
+    }
+}
